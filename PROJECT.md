@@ -1,0 +1,3 @@
+# Ingrezo AI
+
+Project documentation.
